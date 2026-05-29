@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="APEX Software – شركة برمجيات عملاقة لتطوير المواقع، التطبيقات، الأنظمة الإدارية والمحاسبية وتطبيقات الهواتف والحواسيب." />
+  <meta name="theme-color" content="#06070d" />
+  <title>APEX Software — صرح برمجي وتكنولوجي</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;900&family=Orbitron:wght@500;700;900&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- خلفية كانفس متحركة -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="grid-overlay"></div>
+  <div class="noise-overlay"></div>
+
+  <!-- شاشة التحميل -->
+  <div class="loader" id="loader">
+    <div class="loader-core">
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <div class="loader-ring"></div>
+      <div class="loader-logo">APEX</div>
+    </div>
+    <div class="loader-text">جارٍ تشغيل المحركات البرمجية...</div>
+  </div>
+
+  <!-- شريط التنقل -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-mountain-sun"></i></span>
+        <span class="logo-text">APEX<small>Software</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#home"><i class="fa-solid fa-house"></i> الرئيسية</a>
+        <a href="#services"><i class="fa-solid fa-layer-group"></i> خدماتنا</a>
+        <a href="#process"><i class="fa-solid fa-diagram-project"></i> منهجيتنا</a>
+        <a href="#tech"><i class="fa-solid fa-microchip"></i> تقنياتنا</a>
+        <a href="#portfolio"><i class="fa-solid fa-briefcase"></i> أعمالنا</a>
+        <a href="#contact"><i class="fa-solid fa-paper-plane"></i> تواصل</a>
+      </nav>
+      <a href="https://wa.me/9647885903898" target="_blank" class="cta-btn nav-cta">
+        <i class="fa-brands fa-whatsapp"></i> ابدأ مشروعك
+      </a>
+      <button class="menu-toggle" id="menuToggle"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <!-- القسم الرئيسي -->
+  <section class="hero" id="home">
+    <div class="hero-orb orb1"></div>
+    <div class="hero-orb orb2"></div>
+    <div class="hero-orb orb3"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="pulse-dot"></span>
+        <span>مرحبًا في عصر جديد من البرمجة</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="title-line">نحن</span>
+        <span class="title-line gradient-text glitch" data-text="APEX SOFTWARE">APEX SOFTWARE</span>
+        <span class="title-line">نحوّل أفكارك إلى <span class="typed-text" id="typed"></span></span>
+      </h1>
+      <p class="hero-desc">
+        شركة برمجيات عملاقة تصنع <b>المواقع الإلكترونية</b>، <b>تطبيقات الهواتف</b>،
+        <b>تطبيقات الحواسيب</b>، <b>أنظمة المبيعات والمحاسبة</b> وكل ما يخطر ببالك من حلول رقمية.
+        فقط شاركنا فكرتك ونحوّلها إلى <span class="hl">أسطورة تكنولوجية</span>.
+      </p>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/9647885903898" target="_blank" class="cta-btn primary">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>شاركنا فكرتك الآن</span>
+          <span class="btn-glow"></span>
+        </a>
+        <a href="#services" class="cta-btn ghost">
+          <i class="fa-solid fa-rocket"></i>
+          <span>اكتشف خدماتنا</span>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><div class="num" data-target="150">0</div><div class="lbl">+ مشروع منجز</div></div>
+        <div class="stat"><div class="num" data-target="98">0</div><div class="lbl">% رضا العملاء</div></div>
+        <div class="stat"><div class="num" data-target="24">0</div><div class="lbl">/7 دعم فني</div></div>
+        <div class="stat"><div class="num" data-target="15">0</div><div class="lbl">+ تقنية حديثة</div></div>
+      </div>
+    </div>
+
+    <!-- بطاقة الكود ثلاثية الأبعاد -->
+    <div class="hero-visual">
+      <div class="code-card tilt">
+        <div class="code-header">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="file-name">apex.idea.js</span>
+        </div>
+<pre class="code-body"><code><span class="kw">const</span> <span class="vr">idea</span> = <span class="st">"حلمك"</span>;
+<span class="kw">const</span> <span class="vr">team</span> = <span class="fn">APEX</span>(<span class="vr">developers</span>, <span class="vr">designers</span>);
+
+<span class="kw">async function</span> <span class="fn">launch</span>() {
+  <span class="kw">const</span> <span class="vr">plan</span>   = <span class="kw">await</span> <span class="fn">analyze</span>(<span class="vr">idea</span>);
+  <span class="kw">const</span> <span class="vr">design</span> = <span class="kw">await</span> <span class="fn">craft</span>(<span class="vr">plan</span>);
+  <span class="kw">const</span> <span class="vr">code</span>   = <span class="kw">await</span> <span class="fn">build</span>(<span class="vr">design</span>);
+  <span class="kw">return</span> <span class="fn">deploy</span>(<span class="vr">code</span>); <span class="cm">// 🚀 أسطورة</span>
+}
+
+<span class="fn">launch</span>().<span class="fn">then</span>(() =&gt; <span class="fn">celebrate</span>());</code></pre>
+        <div class="card-glow"></div>
+      </div>
+
+      <div class="float-icon fi1"><i class="fa-brands fa-react"></i></div>
+      <div class="float-icon fi2"><i class="fa-brands fa-node-js"></i></div>
+      <div class="float-icon fi3"><i class="fa-brands fa-python"></i></div>
+      <div class="float-icon fi4"><i class="fa-brands fa-flutter"></i></div>
+      <div class="float-icon fi5"><i class="fa-brands fa-aws"></i></div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>اكتشف المزيد</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- الخدمات -->
+  <section class="section services" id="services">
+    <div class="section-head reveal">
+      <span class="kicker"><i class="fa-solid fa-layer-group"></i> خدماتنا</span>
+      <h2>حلول برمجية <span class="gradient-text">بلا حدود</span></h2>
+      <p>نقدّم منظومة متكاملة من الخدمات التقنية تغطي كل ما يحتاجه مشروعك من الفكرة وحتى الإطلاق.</p>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card reveal" style="--clr:#7c3aed">
+        <div class="svc-icon"><i class="fa-solid fa-globe"></i></div>
+        <h3>تصميم وتطوير المواقع</h3>
+        <p>مواقع ويب احترافية وسريعة، متجاوبة مع جميع الأجهزة، ومُحسّنة لمحركات البحث (SEO).</p>
+        <ul><li>مواقع شركات</li><li>متاجر إلكترونية</li><li>منصات تعليمية وخدمية</li></ul>
+        <div class="card-shine"></div>
+      </article>
+
+      <article class="service-card reveal" style="--clr:#06b6d4">
+        <div class="svc-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+        <h3>تطبيقات الهواتف</h3>
+        <p>تطبيقات أصلية وهجينة بأداء عالٍ لنظامي Android و iOS بأحدث التقنيات.</p>
+        <ul><li>Flutter / React Native</li><li>Kotlin / Swift</li><li>تكامل مع API ودفع إلكتروني</li></ul>
+        <div class="card-shine"></div>
+      </article>
+
+      <article class="service-card reveal" style="--clr:#22d3ee">
+        <div class="svc-icon"><i class="fa-solid fa-desktop"></i></div>
+        <h3>تطبيقات الحواسيب</h3>
+        <p>برامج سطح المكتب لنظام Windows و Linux و macOS بقواعد بيانات قوية وأداء فائق.</p>
+        <ul><li>C# / .NET</li><li>Electron / Tauri</li><li>Qt / Python</li></ul>
+        <div class="card-shine"></div>
+      </article>
+
+      <article class="service-card reveal" style="--clr:#f43f5e">
+        <div class="svc-icon"><i class="fa-solid fa-cash-register"></i></div>
+        <h3>أنظمة المبيعات (POS)</h3>
+        <p>أنظمة كاشير وإدارة مبيعات متكاملة للمحلات والمطاعم والصيدليات والسوبرماركت.</p>
+        <ul><li>طباعة فواتير وباركود</li><li>إدارة المخزون</li><li>تقارير لحظية</li></ul>
+        <div class="card-shine"></div>
+      </article>
+
+      <article class="service-card reveal" style="--clr:#10b981">
+        <div class="svc-icon"><i class="fa-solid fa-chart-line"></i></div>
+        <h3>أنظمة الحسابات</h3>
+        <p>برامج محاسبية كاملة تشمل القيود اليومية، الموردين، العملاء، الميزانية والأرباح.</p>
+        <ul><li>محاسبة المخازن</li><li>كشف حسابات</li><li>تقارير ضريبية</li></ul>
+        <div class="card-shine"></div>
+      </article>
+
+      <article class="service-card reveal" style="--clr:#f59e0b">
+        <div class="svc-icon"><i class="fa-solid fa-gears"></i></div>
+        <h3>أنظمة إدارية مخصصة</h3>
+        <p>ERP، CRM، أنظمة موارد بشرية، مستشفيات، عيادات، مدارس، فنادق، كراجات وغيرها.</p>
+        <ul><li>تحليل احتياجاتك بدقة</li><li>تصميم مخصص 100%</li><li>دعم مستمر بعد التسليم</li></ul>
+        <div class="card-shine"></div>
+      </article>
+
+      <article class="service-card reveal" style="--clr:#a78bfa">
+        <div class="svc-icon"><i class="fa-solid fa-cloud"></i></div>
+        <h3>الحلول السحابية</h3>
+        <p>استضافة، خوادم، قواعد بيانات، نشر تلقائي CI/CD، وحلول DevOps متكاملة.</p>
+        <ul><li>AWS / Azure / GCP</li><li>Docker / Kubernetes</li><li>أمان واستعادة بيانات</li></ul>
+        <div class="card-shine"></div>
+      </article>
+
+      <article class="service-card reveal" style="--clr:#ec4899">
+        <div class="svc-icon"><i class="fa-solid fa-robot"></i></div>
+        <h3>الذكاء الاصطناعي</h3>
+        <p>دمج تقنيات الذكاء الاصطناعي وتعلّم الآلة في منتجاتك لتجربة استثنائية.</p>
+        <ul><li>روبوتات محادثة</li><li>تحليل بيانات</li><li>رؤية حاسوبية</li></ul>
+        <div class="card-shine"></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- منهجية العمل -->
+  <section class="section process" id="process">
+    <div class="section-head reveal">
+      <span class="kicker"><i class="fa-solid fa-diagram-project"></i> منهجيتنا</span>
+      <h2>من الفكرة إلى <span class="gradient-text">الأسطورة</span></h2>
+      <p>منهجية عمل احترافية بخطوات واضحة تضمن لك نتائج تفوق التوقعات.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-line"></div>
+      <div class="step reveal"><div class="step-num">01</div><div class="step-body"><h3>الاكتشاف والتحليل</h3><p>نستمع لفكرتك، نحلّل السوق والمنافسين، ونحدد المتطلبات بدقة.</p></div></div>
+      <div class="step reveal"><div class="step-num">02</div><div class="step-body"><h3>التصميم UX/UI</h3><p>نصمّم واجهات عصرية وتجربة مستخدم سلسة تترك انطباعًا لا يُنسى.</p></div></div>
+      <div class="step reveal"><div class="step-num">03</div><div class="step-body"><h3>التطوير والبرمجة</h3><p>فريقنا يكتب كودًا نظيفًا قابلاً للتوسعة بأحدث التقنيات العالمية.</p></div></div>
+      <div class="step reveal"><div class="step-num">04</div><div class="step-body"><h3>الاختبار وضمان الجودة</h3><p>اختبارات شاملة على كل المنصات لضمان الأداء والأمان والاستقرار.</p></div></div>
+      <div class="step reveal"><div class="step-num">05</div><div class="step-body"><h3>الإطلاق والدعم</h3><p>ننشر مشروعك بكل احترافية ونقدّم لك دعمًا فنيًا مستمرًا بعد الإطلاق.</p></div></div>
+    </div>
+  </section>
+
+  <!-- التقنيات -->
+  <section class="section tech" id="tech">
+    <div class="section-head reveal">
+      <span class="kicker"><i class="fa-solid fa-microchip"></i> ترسانتنا التقنية</span>
+      <h2>نستخدم <span class="gradient-text">أقوى التقنيات</span> في العالم</h2>
+      <p>مكدّس تقني حديث ومتطور يضمن أداءً خارقًا وأمانًا عاليًا لمشاريعك.</p>
+    </div>
+
+    <div class="tech-marquee">
+      <div class="marquee-track">
+        <div class="tech-item"><i class="fa-brands fa-react"></i><span>React</span></div>
+        <div class="tech-item"><i class="fa-brands fa-vuejs"></i><span>Vue</span></div>
+        <div class="tech-item"><i class="fa-brands fa-angular"></i><span>Angular</span></div>
+        <div class="tech-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+        <div class="tech-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+        <div class="tech-item"><i class="fa-brands fa-php"></i><span>Laravel</span></div>
+        <div class="tech-item"><i class="fa-brands fa-java"></i><span>Java</span></div>
+        <div class="tech-item"><i class="fa-brands fa-swift"></i><span>Swift</span></div>
+        <div class="tech-item"><i class="fa-brands fa-flutter"></i><span>Flutter</span></div>
+        <div class="tech-item"><i class="fa-brands fa-android"></i><span>Android</span></div>
+        <div class="tech-item"><i class="fa-brands fa-apple"></i><span>iOS</span></div>
+        <div class="tech-item"><i class="fa-brands fa-aws"></i><span>AWS</span></div>
+        <div class="tech-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+        <div class="tech-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+        <div class="tech-item"><i class="fa-solid fa-database"></i><span>SQL</span></div>
+        <!-- مكرر لتأثير الحركة المستمرة -->
+        <div class="tech-item"><i class="fa-brands fa-react"></i><span>React</span></div>
+        <div class="tech-item"><i class="fa-brands fa-vuejs"></i><span>Vue</span></div>
+        <div class="tech-item"><i class="fa-brands fa-angular"></i><span>Angular</span></div>
+        <div class="tech-item"><i class="fa-brands fa-node-js"></i><span>Node.js</span></div>
+        <div class="tech-item"><i class="fa-brands fa-python"></i><span>Python</span></div>
+        <div class="tech-item"><i class="fa-brands fa-php"></i><span>Laravel</span></div>
+        <div class="tech-item"><i class="fa-brands fa-java"></i><span>Java</span></div>
+        <div class="tech-item"><i class="fa-brands fa-swift"></i><span>Swift</span></div>
+        <div class="tech-item"><i class="fa-brands fa-flutter"></i><span>Flutter</span></div>
+        <div class="tech-item"><i class="fa-brands fa-android"></i><span>Android</span></div>
+        <div class="tech-item"><i class="fa-brands fa-apple"></i><span>iOS</span></div>
+        <div class="tech-item"><i class="fa-brands fa-aws"></i><span>AWS</span></div>
+        <div class="tech-item"><i class="fa-brands fa-docker"></i><span>Docker</span></div>
+        <div class="tech-item"><i class="fa-brands fa-git-alt"></i><span>Git</span></div>
+        <div class="tech-item"><i class="fa-solid fa-database"></i><span>SQL</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- أعمالنا -->
+  <section class="section portfolio" id="portfolio">
+    <div class="section-head reveal">
+      <span class="kicker"><i class="fa-solid fa-briefcase"></i> أعمالنا</span>
+      <h2>مشاريع <span class="gradient-text">صنعت الفارق</span></h2>
+      <p>نختار من أعمالنا ما يعكس قدرتنا على تقديم حلول مبتكرة في مجالات متنوعة.</p>
+    </div>
+
+    <div class="portfolio-grid">
+      <div class="proj reveal">
+        <div class="proj-icon"><i class="fa-solid fa-flask-vial"></i></div>
+        <h3>نظام المختبرات الطبية</h3>
+        <p>منظومة متكاملة لإدارة المختبرات الطبية وتقارير المرضى.</p>
+      </div>
+      <div class="proj reveal">
+        <div class="proj-icon"><i class="fa-solid fa-mortar-pestle"></i></div>
+        <h3>نظام إدارة الصيدليات</h3>
+        <p>إدارة مخزون الأدوية، تواريخ الصلاحية، الفواتير والمبيعات.</p>
+      </div>
+      <div class="proj reveal">
+        <div class="proj-icon"><i class="fa-solid fa-car-side"></i></div>
+        <h3>نظام إدارة كراجات السيارات</h3>
+        <p>متابعة الصيانة، قطع الغيار، الكشف الفني وفواتير العملاء.</p>
+      </div>
+      <div class="proj reveal">
+        <div class="proj-icon"><i class="fa-solid fa-landmark"></i></div>
+        <h3>متحف رقمي تفاعلي</h3>
+        <p>تجربة رقمية ثلاثية الأبعاد لاستعراض المقتنيات التراثية.</p>
+      </div>
+      <div class="proj reveal">
+        <div class="proj-icon"><i class="fa-solid fa-people-roof"></i></div>
+        <h3>منصة الموارد البشرية</h3>
+        <p>إدارة الموظفين، الرواتب، الإجازات والحضور والانصراف.</p>
+      </div>
+      <div class="proj reveal">
+        <div class="proj-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+        <h3>متاجر إلكترونية</h3>
+        <p>متاجر احترافية مع بوابات دفع ولوحة تحكم قوية.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-band reveal">
+    <div class="cta-inner">
+      <h2>عندك فكرة؟ <span class="gradient-text">نحوّلها إلى أسطورة تكنولوجية</span></h2>
+      <p>تواصل معنا الآن عبر الواتساب وسنرد عليك خلال دقائق.</p>
+      <a href="https://wa.me/9647885903898" target="_blank" class="cta-btn primary big">
+        <i class="fa-brands fa-whatsapp"></i> ابدأ مشروعك مع APEX
+      </a>
+    </div>
+  </section>
+
+  <!-- تواصل -->
+  <section class="section contact" id="contact">
+    <div class="section-head reveal">
+      <span class="kicker"><i class="fa-solid fa-paper-plane"></i> تواصل معنا</span>
+      <h2>دعنا <span class="gradient-text">نصنع شيئًا عظيمًا</span> معًا</h2>
+      <p>اختر الطريقة الأنسب لك للتواصل مع فريقنا.</p>
+    </div>
+
+    <div class="contact-grid">
+      <a href="https://wa.me/9647885903898" target="_blank" class="contact-card reveal" style="--clr:#25D366">
+        <div class="cc-icon"><i class="fa-brands fa-whatsapp"></i></div>
+        <h3>واتساب الأعمال</h3>
+        <p>0788 590 3898</p>
+        <span class="cc-go">ابدأ المحادثة <i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+      <a href="https://www.facebook.com/share/1Kvm1WnwLk/?mibextid=wwXIfr" target="_blank" class="contact-card reveal" style="--clr:#1877F2">
+        <div class="cc-icon"><i class="fa-brands fa-facebook-f"></i></div>
+        <h3>فيسبوك</h3>
+        <p>صفحتنا الرسمية</p>
+        <span class="cc-go">زُر الصفحة <i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+      <a href="https://www.instagram.com/apexs.oftware?igsh=MXVnb2YwMWg2cmpsNA%3D%3D&utm_source=qr" target="_blank" class="contact-card reveal" style="--clr:#E1306C">
+        <div class="cc-icon"><i class="fa-brands fa-instagram"></i></div>
+        <h3>إنستغرام</h3>
+        <p>@apexs.oftware</p>
+        <span class="cc-go">تابعنا <i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+      <a href="tel:+9647885903898" class="contact-card reveal" style="--clr:#7c3aed">
+        <div class="cc-icon"><i class="fa-solid fa-phone-volume"></i></div>
+        <h3>اتصال مباشر</h3>
+        <p>+964 788 590 3898</p>
+        <span class="cc-go">اتصل بنا <i class="fa-solid fa-arrow-left"></i></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- التذييل -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <a href="#home" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-mountain-sun"></i></span>
+          <span class="logo-text">APEX<small>Software</small></span>
+        </a>
+        <p class="ft-desc">صرح برمجي وتكنولوجي عملاق. نصنع المستقبل الرقمي بأيدٍ عراقية محترفة.</p>
+        <div class="socials">
+          <a href="https://wa.me/9647885903898" target="_blank" title="واتساب"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.facebook.com/share/1Kvm1WnwLk/?mibextid=wwXIfr" target="_blank" title="فيسبوك"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/apexs.oftware?igsh=MXVnb2YwMWg2cmpsNA%3D%3D&utm_source=qr" target="_blank" title="إنستغرام"><i class="fa-brands fa-instagram"></i></a>
+          <a href="tel:+9647885903898" title="اتصال"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#process">منهجيتنا</a></li>
+          <li><a href="#tech">تقنياتنا</a></li>
+          <li><a href="#portfolio">أعمالنا</a></li>
+          <li><a href="#contact">تواصل</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>خدماتنا</h4>
+        <ul>
+          <li>تطوير المواقع</li>
+          <li>تطبيقات الهواتف</li>
+          <li>تطبيقات الحواسيب</li>
+          <li>أنظمة المبيعات</li>
+          <li>أنظمة الحسابات</li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul>
+          <li><i class="fa-brands fa-whatsapp"></i> 07885903898</li>
+          <li><i class="fa-solid fa-globe"></i> apexsoftware.dev</li>
+          <li><i class="fa-solid fa-location-dot"></i> العراق</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 <b>APEX Software</b> — جميع الحقوق محفوظة. صُنع بـ <i class="fa-solid fa-heart" style="color:#f43f5e"></i> في العراق.</p>
+    </div>
+  </footer>
+
+  <!-- زر واتساب عائم -->
+  <a href="https://wa.me/9647885903898" target="_blank" class="wa-float" title="تواصل عبر واتساب">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <script src="app.js"></script>
+</body>
+</html>
